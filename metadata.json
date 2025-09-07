@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini AI 翻譯程式",
+  "description": "一款強大的 AI 翻譯工具，可讓您上傳文件（PDF、TXT）、貼上文字或輸入網址，並利用 Gemini AI 的能力，將內容翻譯成通順自然的繁體中文（台灣）。",
+  "requestFramePermissions": []
+}
